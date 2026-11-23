@@ -1768,6 +1768,105 @@
         "audit_writer":
         {
             
+        },
+
+        "aivax_tui":
+        {
+
+            "main_menu":
+            {
+                "util_menu_item_list":
+                [
+                    
+                    {                
+                        "use" : true,
+                        "tag": "01)",
+                        "menu_name": "AIVAX Start",
+                        "callback_event" : "on_menu_aivax_start"
+                    },
+
+                    {                
+                        "use" : true,
+                        "tag": "02)",
+                        "menu_name": "AIVAX Stop",
+                        "callback_event" : "on_menu_aivax_stop"
+                    },
+
+                    {                
+                        "use" : true,
+                        "tag": "02)",
+                        "menu_name": "AIVAX Status Check",
+                        "callback_event" : ""
+                    },
+
+                    {                
+                        "use" : true,
+                        "tag": "",
+                        "menu_name": "-----------------",
+                        "callback_event" : ""
+                    },
+                    
+                    {                
+                        "use" : true,
+                        "tag": "06)",
+                        "menu_name": "Version",
+                        "callback_event" : "on_menu_version"
+                    },
+                    
+                    {
+                        "use" : true,
+                        "tag": "07)",
+                        "menu_name": "Exit",
+                        "callback_event" : "on_menu_exit"
+                    }  
+                ] 
+            },
+
+            "util_string_resource":
+            {
+                "background_title" : "SNIPER AIVAX UTIL V1.0.0.1",
+                
+                "exit_menu" : "AIVAX UTIL UI를 종료하시겠습니까?",
+
+                "text_select_main_menu" : "SNIPER AIVAX 설치\n 설치 옵션을 선택하세요",
+
+                "cancel_check_license" : "라이선스 입력을 취소하시겠습니까? (메인 화면으로 이동)",
+                "cancel_check_mariadb_auth" : "정책 DB 계정의 입력을 취소하시겠습니까? (메인 화면으로 이동)",
+                "cancel_check_opensearch_auth" : "로그 DB 계정의 입력을 취소하시겠습니까? (메인 화면으로 이동)",
+
+                                
+                "confirm_aivax_start" : "AIVAX의 서비스를 시작합니다. \n\n 진행하시겠습니까?",
+                "confirm_aivax_stop" : "AIVAX의 서비스를 종료합니다. \n\n 진행하시겠습니까?",
+
+                "error_package_service_status" : "패키지 설치후 서비스 기동중 오류가 발생하였습니다.",
+
+                "progress_start_install" : "설치를 진행중입니다. \n\n{detail}",
+                "progress_finish_install" : "설치가 완료되었습니다.",
+
+
+                "prepared_message" : "중비중입니다. \n\n 다음 패키지 버전에서 제공해 드리겠습니다.",
+
+                "select_sub_util_menu" : "SNIPER AIVAX 부가 모듈 옵션\n다음의 옵션 항목을 선택하세요",
+
+                "dialog_title_mainmenu" : "SNIPER AIVAX UTIL",
+                "dialog_title_version" : "SNIPER AIVAX 버전 정보",
+                                
+                "dialog_title_server_security_check" : "SNIPER AIVAX 서버 보안 검사",
+
+                "dialog_yes_button" : "예",
+                "dialog_no_button" : "아니오",
+
+                "dialog_ok_button" : "확인",
+                "dialog_cancel_button" : "취소",
+                "dialog_exit_button" : "종료",
+
+                "install_output_final_success" : "SUCCESS", 
+                "install_output_success" : "OK",
+                "install_output_fail" : "Fail",
+
+                "exception_message" : "알수 없는 오류가 발생하여 프로그램을 종료합니다."
+            }
+                   
         }
 
     },
