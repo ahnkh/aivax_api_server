@@ -491,6 +491,22 @@
                         "package_service_config_file" : "{package_root}/extension/valkey-install/aivax-valkey.service",
                         "dest_install_dir" : "/etc/systemd/system/aivax-valkey.service"
                     }
+                },
+
+                "gemini_proxy_install":
+                {
+
+                    "proxy_install":
+                    {
+                        "source_file" : "{package_root}/extension/gemini-proxy-install/gemini_proxy",
+                        "dest_dir" : "{aivax_install_root}"
+                    },
+
+                    "gemini_service_install":
+                    {
+                        "package_service_config_file" : "{package_root}/extension/gemini-proxy-install/gemini-proxy.service",
+                        "dest_install_dir" : "/etc/systemd/system/gemini-proxy.service"
+                    }
                 }
             },
 
@@ -1284,7 +1300,8 @@
                 {"use" : true, "id" : "squid", "service" : "squid", "custom_run_call": "run_service", "custom_stop_call": "stop_service", "restart_flag" : false},
 
                 {"use" : true, "id" : "toolkit", "service" : "aivax-toolkit", "custom_run_call": "run_toolkit", "custom_stop_call": "stop_service", "restart_flag" : true, "use_run_audit": false},
-                {"use" : true, "id" : "llama-server", "service" : "aivax-llama", "custom_run_call": "run_service", "custom_stop_call": "stop_service", "restart_flag" : true, "use_run_audit": true}
+                {"use" : true, "id" : "llama-server", "service" : "aivax-llama", "custom_run_call": "run_service", "custom_stop_call": "stop_service", "restart_flag" : true, "use_run_audit": true},
+                {"use" : true, "id" : "gemini-proxy", "service" : "gemini-proxy", "custom_run_call": "run_service", "custom_stop_call": "stop_service", "restart_flag" : true, "use_run_audit": false}
             ],
 
             "daemon_list" : 
