@@ -61,7 +61,8 @@ def check_integrity(kshellMainApp:KShellMainApp):
         "detail_cmd" : "server_integrity",     
         "detail_sub_cmd" : "check_server_integrity",  
         "aivax_install_root" :"/home1/aivax", 
-        "api_print_console" : 1
+        "api_print_console" : 1,
+        "enable_write_audit" : False
     })  
     
     pass
