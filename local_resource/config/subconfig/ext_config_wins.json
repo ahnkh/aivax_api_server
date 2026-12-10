@@ -653,9 +653,7 @@
                                 "custom_exclude_match" : 
                                 [
                                     "slm_request",
-                                    "pipe_request",
-                                    "dummy",
-                                    "test",
+                                    "pipe_request",                                                                   
                                     ".git",
                                     ".vscode",
                                     "pipe_notify"
@@ -747,15 +745,10 @@
                                 "exclude_ext" : [".pyc", ".log", ".txt", ".sql", ".yaml", ".dbb", ".sh"],
                                 "custom_exclude_match" : 
                                 [
-                                    "slm_request",
-                                    "pipe_request",
-                                    "dummy",
-                                    "test",
                                     ".git",
                                     ".vscode",
                                     "pipe_notify",
-                                    ".toolkit",
-                                    "txt"
+                                    ".toolkit"
                                 ],
 
                                 "custom_new_file_allow_match":
